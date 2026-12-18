@@ -2,6 +2,12 @@
 
 MSMErise is a full-stack web application for micro, small, and medium enterprises (MSMEs) to manage crowdfunding campaigns, track investments, and list or browse industrial assets. It pairs a React + Vite dashboard frontend with a NestJS REST API backend backed by in-memory stores.
 
+Built alongside [@AjnasNB](https://github.com/AjnasNB) and [@NaveenCJoy](https://github.com/NaveenCJoy), MSMErise won 2nd place at the Summer Startup Festival Archathon at GEC Thrissur (INR 15,000 cash prize).
+
+## Screenshots
+
+![MSMErise Dashboard](docs/screenshots/dashboard.jpg)
+
 ## Tech Stack
 
 - **Frontend:** React 18, Vite 3, Tailwind CSS, Material Tailwind, React Router, ApexCharts (`react-apexcharts`)
